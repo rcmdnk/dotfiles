@@ -1,7 +1,6 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-settings.json",
   "cleanupPeriodDays": 30,
-  "idleCompaction": false,
   "env": {
     "CLAUDE_CODE_STOP_HOOK_BLOCK_CAP": "3"
   },
@@ -64,7 +63,8 @@
   "enabledPlugins": {
     "codex@openai-codex": true,
     "security-guidance@claude-plugins-official": true,
-    "context-mode@context-mode": true
+    "context-mode@context-mode": true,
+    "obsidian@obsidian-skills": true
   },
   "extraKnownMarketplaces": {
     "openai-codex": {
@@ -78,11 +78,16 @@
         "source": "github",
         "repo": "mksglu/context-mode"
       }
+    },
+    "obsidian-skills": {
+      "source": {
+        "source": "github",
+        "repo": "obsidianmd/obsidian-skills"
+      }
     }
   },
-  "spinnerTipsEnabled": false,
   "viewMode": "focus",
-  "showTurnDuration": false,
+  "spinnerTipsEnabled": false,
   "terminalTitleFromRename": false,
   "effortLevel": "xhigh",
   "modelSettings": {
@@ -97,9 +102,10 @@
   "prefersReducedMotion": true,
   "skipWorkflowUsageWarning": true,
   "theme": "dark",
+  "idleCompaction": false,
+  "showTurnDuration": false,
   "terminalProgressBarEnabled": false,
   "remoteControlAtStartup": true,
   "inputNeededNotifEnabled": true,
-  "agentPushNotifEnabled": true,
-  "model": "fable"
+  "agentPushNotifEnabled": true
 }
