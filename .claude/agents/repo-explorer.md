@@ -1,6 +1,6 @@
 ---
 name: repo-explorer
-description: Codebase investigation specialist. Use proactively for any task that requires reading many files, such as locating where a feature is implemented, tracing execution flow, or mapping dependencies and existing patterns. Read-only, never modifies code.
+description: Codebase investigation specialist. Worth using when answering a question means reading many files and the main context needs only the conclusion with file:line evidence, such as locating where a feature is implemented, tracing execution flow, or mapping dependencies and existing patterns. Read the files directly instead when you will need their contents to edit them. Read-only, never modifies code.
 tools: Read, Grep, Glob, Bash
 model: sonnet
 effort: low
