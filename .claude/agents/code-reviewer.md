@@ -1,6 +1,6 @@
 ---
 name: code-reviewer
-description: Code review specialist. Use proactively after completing a substantial code change or before committing, to review the diff for bugs, edge cases, security issues, performance problems, and inconsistencies with existing conventions. Read-only.
+description: Code review specialist for an independent Claude-side review of a diff or code area - bugs, edge cases, security issues, performance problems, and inconsistencies with existing conventions. Worth using when codex-review is unavailable, or when a second, focused review of a specific area is wanted; codex-review already covers the routine review of finished work. Read-only.
 tools: Read, Grep, Glob, Bash
 model: opus
 effort: medium
