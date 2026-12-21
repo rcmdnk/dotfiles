@@ -32,7 +32,12 @@
       "Read(./.keys)",
       "Read(~/.keys)",
       "Read(./secrets/**)",
-      "Bash(git reset --hard*)"
+      "Bash(git reset --hard*)",
+      "Read(~/.ssh/**)",
+      "Read(~/.aws/**)",
+      "Bash(git checkout -- *)",
+      "Bash(git clean *)",
+      "Bash(git stash drop *)"
     ],
     "defaultMode": "auto",
     "skipAutoPermissionPrompt": true
