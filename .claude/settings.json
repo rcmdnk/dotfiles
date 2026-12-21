@@ -34,8 +34,7 @@
       "Read(./secrets/**)",
       "Bash(git reset --hard*)"
     ],
-    "defaultMode": "auto",
-    "skipAutoPermissionPrompt": true
+    "defaultMode": "auto"
   },
   "skillOverrides": {
     "docx": "name-only",
