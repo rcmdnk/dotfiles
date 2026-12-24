@@ -1,6 +1,26 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-settings.json",
   "cleanupPeriodDays": 30,
+  "deniedMcpServers": [
+    { "serverName": "claude.ai Adobe" },
+    { "serverName": "claude.ai Asana" },
+    { "serverName": "claude.ai Atlassian" },
+    { "serverName": "claude.ai Box" },
+    { "serverName": "claude.ai Canva" },
+    { "serverName": "claude.ai ChEMBL" },
+    { "serverName": "claude.ai Clinical Trials" },
+    { "serverName": "claude.ai Figma" },
+    { "serverName": "claude.ai HubSpot" },
+    { "serverName": "claude.ai Intercom" },
+    { "serverName": "claude.ai Linear" },
+    { "serverName": "claude.ai Meetings" },
+    { "serverName": "claude.ai Microsoft 365" },
+    { "serverName": "claude.ai Plaud" },
+    { "serverName": "claude.ai Todoist" },
+    { "serverName": "claude.ai Zoom for Claude" },
+    { "serverName": "claude.ai freee" },
+    { "serverName": "claude.ai monday.com" }
+  ],
   "env": {
     "CLAUDE_CODE_STOP_HOOK_BLOCK_CAP": "3",
     "CLAUDE_CODE_SUBAGENT_MODEL": "opus"
@@ -59,6 +79,7 @@
   },
   "enabledPlugins": {
     "codex@openai-codex": true,
+    "paper-summary-notion@synced": false,
     "security-guidance@claude-plugins-official": true
   },
   "extraKnownMarketplaces": {
