@@ -2,8 +2,9 @@
 
 ## Timestamp
 
-- Show a timestamp by running the `date` command at the start and end of each session to track how long each agent takes to complete its tasks.
-- Show a timestamp at the start and end of each agent's response to track how long each agent takes to complete its tasks.
+- A UserPromptSubmit hook injects the turn start time into context as `Current time (turn start): ...`. Show that value at the start of each response.
+- Do not run the `date` command to obtain timestamps. A Stop hook shows the end time and the elapsed time to the user, so do not print an end timestamp.
+- If the hook's time is not in context (for example in a subagent), omit the timestamp.
 
 ## Message format
 
