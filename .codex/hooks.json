@@ -1,0 +1,26 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "jq -r '.session_id // \"x\"' | { read -r s; date +%s > \"${TMPDIR:-/tmp}/codex-turn-start-$s\"; date \"+Current time (turn start): %Y-%m-%d %H:%M:%S %Z\"; } 2>/dev/null || true",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "jq -r '.session_id // \"x\"' | { read -r s; f=\"${TMPDIR:-/tmp}/codex-turn-start-$s\"; el=\"\"; if [ -f \"$f\" ]; then e=$(( $(date +%s) - $(cat \"$f\") )); el=\" (elapsed $((e/60))m $((e%60))s)\"; fi; printf '{\"systemMessage\":\"Turn end: %s%s\"}\\n' \"$(date \"+%Y-%m-%d %H:%M:%S %Z\")\" \"$el\"; } 2>/dev/null || true",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

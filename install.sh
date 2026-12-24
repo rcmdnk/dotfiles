@@ -165,6 +165,7 @@ fi
 # codex
 myinstall "$curdir/.codex/config.toml" "$instdir/.codex/config.toml"
 myinstall "$curdir/.codex/AGENTS.md" "$instdir/.codex/AGENTS.md"
+myinstall "$curdir/.codex/hooks.json" "$instdir/.codex/hooks.json"
 myinstall "$curdir/.codex/agents" "$instdir/.codex/agents"
 myinstall "$curdir/.codex/rules/my.rules" "$instdir/.codex/rules/my.rules" 1
 
