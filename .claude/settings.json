@@ -79,6 +79,7 @@
   },
   "enabledPlugins": {
     "codex@openai-codex": true,
+    "cowork-plugin-management@synced": false,
     "paper-summary-notion@synced": false,
     "security-guidance@claude-plugins-official": true
   },
