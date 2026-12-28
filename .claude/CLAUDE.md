@@ -43,6 +43,11 @@
 - Worktrees must be created under the `.worktree/` directory, and the branch name must match the worktree name.
 - If multiple agents are working on the same repository, each agent should create a separate worktree to avoid conflicts.
 
+## Failing checks
+
+- When a test, build, or lint check fails, fix the cause, not the check. Do not skip a flaky test, add sleeps, or retry it until it passes, because that hides the failure; if you cannot find the root cause, tell the user what you found.
+- If a check still fails after three rounds of fixes, stop and report what you tried instead of continuing to iterate, so the user can decide how to proceed.
+
 ## Review Procedure for Substantial Work
 
 When you finish a substantial unit of work (a feature, a non-trivial bug fix, a multi-file refactor, a security-sensitive change), and when you produce a plan or design, run the `codex-review` skill before declaring the task complete or committing. It gives an independent review from a different model, which catches issues a self-check tends to miss, so treat it as the final check on finished work rather than a step to repeat during the work. Skip it for trivial edits such as typo fixes, single-line tweaks, or minor wording adjustments.
