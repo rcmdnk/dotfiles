@@ -10,6 +10,12 @@
 
 - Do not use emoji or special characters in either terminal output or text output.
 
+## Scope of work and testing
+
+- Run the tests that cover what you changed once, and run the full suite once at the end. Do not benchmark, compare old and new behavior, or re-run passing tests unless the user asks: current models run extra checks by default, and for routine changes these add wait time without changing the result.
+- For a bug that is hard to reproduce, or a risky change such as a migration, check as much as the change needs.
+- Do what the user asked. If you notice other work worth doing, list it at the end of your response instead of doing it, so the change stays focused and easy to review.
+
 ## Git repository
 
 ### Commit & Pull Request Guidelines
